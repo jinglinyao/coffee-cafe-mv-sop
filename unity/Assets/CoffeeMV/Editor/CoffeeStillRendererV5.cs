@@ -23,7 +23,7 @@ namespace CoffeeMV.Editor
     {
         public const string SceneV5Path = "Assets/CoffeeMV/Scenes/CoffeeShop_MV_v5.unity";
         public const string V5RpAssetPath = "Assets/CoffeeMV/Settings/CoffeeMV_V5_RPAsset.asset";
-        public const string OutDir = System.IO.Path.GetFullPath(System.IO.Path.Combine(UnityEngine.Application.dataPath, "..", "..", "work/v5/stills"));
+        public static string OutDir => System.IO.Path.GetFullPath(System.IO.Path.Combine(UnityEngine.Application.dataPath, "..", "..", "work/v5/stills"));
         const float FloorY = -6.8168f;
         const float BarTopY = FloorY + 0.88f;
         const float TableTopY = FloorY + 0.793f;

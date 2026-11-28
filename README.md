@@ -96,26 +96,28 @@
 
 ---
 
-## 五、快速复现（摘要）
+## 五、快速复现（支持零商业资产独立跑通）
 
 完整步骤见 [sop/AGENT_REPLICATION_GUIDE.md](sop/AGENT_REPLICATION_GUIDE.md) 与 [docs/资源来源与获取清单.md](docs/资源来源与获取清单.md)：
 
 ```bash
 pip install -r requirements.txt
-python -X utf8 tools/fetch_phase2_assets.py   # 一键拉取 Poly Haven CC0 12模型 + 3套 PBR 材质
-python -X utf8 tools/gen_v5_textures.py       # 生成法式黑板/日历/海报/窗外剪纸贴图
-python -X utf8 tools/gen_tv_frames_v5.py      # 生成 12fps 复古 CRT 小电视四套频道帧
-# 自备 audio/song.wav 与 work/audio/lyrics_input.json 后：
-python -X utf8 tools/align_lyrics_mms_v3.py   # Meta MMS_FA 词级强制对齐
-python -X utf8 tools/key_lin_full_v5.py && python -X utf8 tools/gen_act1_v5.py  # ... gen_act2..4_v5.py
-# Unity 6000.3.28f1 Play Mode 渲完四幕 1080p PNG 后：
-python -X utf8 tools/build_master_v5_4.py     # GPU 电影调色 + 暖光晕 + 精剪 + 封装母版
+python -X utf8 tools/setup_linsing_bridge.py --clone   # 同步开源 SingDriver / MicStand 到 unity/Assets/MV/
+python -X utf8 tools/smoke_test_pipeline.py            # 零版权素材一键端到端验证 Python 全管线（8/8 步）
+
+python -X utf8 tools/fetch_phase2_assets.py            # 一键拉取 Poly Haven CC0 12模型 + 3套 PBR 材质
+python -X utf8 tools/gen_v5_textures.py                # 生成法式黑板/日历/海报/窗外剪纸贴图
+python -X utf8 tools/gen_tv_frames_v5.py               # 生成 12fps 复古 CRT 小电视四套频道帧
+# 自备 audio/song.wav 与 work/audio/lyrics_input.json（模板见 docs/data/lyrics_input.example.json）后：
+python -X utf8 tools/align_lyrics_mms_v3.py            # Meta MMS_FA 词级强制对齐
+python -X utf8 tools/make_face_full_v4.py && python -X utf8 tools/key_lin_full_v5.py
+python -X utf8 tools/gen_act1_v5.py && python -X utf8 tools/gen_act2_v5.py && python -X utf8 tools/gen_act3_v5.py && python -X utf8 tools/gen_act4_v5.py
+# Unity 6000.3.28f1 打开 unity/，点菜单 CoffeeMV -> 1. One-Click Build Full V5 Scene（无商业包自动建免费白模外壳）
+# 渲完四幕 1080p PNG 后：
+python -X utf8 tools/build_master_v5_4.py              # GPU 电影调色 + 暖光晕 + 精剪 + 封装母版
 ```
 
-上传或二次开源前，运行自带审计器确认零隐私、零歌词、零超限文件：
-```bash
-python -X utf8 tools/security_and_lyric_audit.py
-```
+> **复现边界说明**：本仓库已通过独立临时目录自动化 Python 全管线烟雾测试（`smoke_test_pipeline.py`）；未购商业咖啡馆包时，`CoffeeStandaloneCafeShellBuilder.cs` 可自动搭建同坐标免费程序化咖啡馆外壳跑通全流程（墙面软装精细度低于原片商业包）。上传或二次开源前请跑 `python -X utf8 tools/security_and_lyric_audit.py` 确认零隐私、零歌词、零超限文件。
 
 ---
 

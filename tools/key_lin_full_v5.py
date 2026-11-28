@@ -1,4 +1,4 @@
-"""Full-song (0.00 - 202.00 s @ 60 fps) natural standing-mic performance & human facial acting track for 3D Lin (v5.1 Rev 3):
+r"""Full-song (0.00 - 202.00 s @ 60 fps) natural standing-mic performance & human facial acting track for 3D Lin (v5.1 Rev 3):
 - Strictly bans uncanny VRoid shapes (Fcl_EYE_Fun, Fcl_EYE_Close_L, Fcl_BRW_Joy, Fcl_BRW_Fun, high Fcl_MTH_Joy)
   that previously squashed eyelashes into black blobs or distorted eyebrows/mouths.
 - Uses ONLY verified, clean, mutually-compatible lin.vrm blendshapes (A/I/U/E/O lip-sync + gentle Fcl_MTH_Fun/Up
@@ -19,9 +19,9 @@ import numpy as np
 sys.path.insert(0, str(LINSING_DIR / 'pipeline\\lin_sing'))
 from keyanim import Anim, mirror, unit
 
-RIG_PATH = str(PROJECT_ROOT / os.path.join('work', 'full_v4', 'rig_sheet_v4.json'))
-STRUCT_PATH = str(PROJECT_ROOT / os.path.join('work', 'audio', 'structure.json'))
-LYRICS_PATH = str(PROJECT_ROOT / os.path.join('work', 'audio', 'lyrics_aligned_v2.json'))
+RIG_PATH = str(PROJECT_ROOT / 'work' / 'full_v4' / 'rig_sheet_v4.json') if (PROJECT_ROOT / 'work' / 'full_v4' / 'rig_sheet_v4.json').exists() else str(PROJECT_ROOT / 'docs' / 'data' / 'rig_sheet_default.json')
+STRUCT_PATH = str(PROJECT_ROOT / 'work' / 'audio' / 'structure.json') if (PROJECT_ROOT / 'work' / 'audio' / 'structure.json').exists() else str(PROJECT_ROOT / 'docs' / 'data' / 'structure.json')
+LYRICS_PATH = next((str(PROJECT_ROOT / 'work' / 'audio' / fn) for fn in ('lyrics_aligned_v3_mms.json', 'lyrics_aligned_v2.json', 'lyrics_input.json') if (PROJECT_ROOT / 'work' / 'audio' / fn).exists()), str(PROJECT_ROOT / 'docs' / 'data' / 'lyrics_input.example.json'))
 FACE_SRC = str(PROJECT_ROOT / os.path.join('work', 'full_v4', 'face_v4.json'))
 OUT_DIR = str(PROJECT_ROOT / os.path.join('work', 'v5', 'full'))
 OUT_BIN = os.path.join(OUT_DIR, "key_v5.bin")

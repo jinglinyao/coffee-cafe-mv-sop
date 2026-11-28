@@ -3,7 +3,7 @@ from config_paths import PROJECT_ROOT, LINSING_DIR
 import json, math, re, heapq
 from pathlib import Path
 
-INSPECT = Path(str(PROJECT_ROOT / os.path.join('work', 'v5', 'scene_v4_inspect.txt')))
+INSPECT = Path((str(PROJECT_ROOT / 'work' / 'v5' / 'scene_v4_inspect.txt') if (PROJECT_ROOT / 'work' / 'v5' / 'scene_v4_inspect.txt').exists() else str(PROJECT_ROOT / 'docs' / 'data' / 'scene_v4_inspect.txt')))
 OUT = Path(str(PROJECT_ROOT / os.path.join('work', 'v5', 'paths_v5.json')))
 
 rx = re.compile(

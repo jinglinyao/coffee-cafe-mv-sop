@@ -19,7 +19,7 @@ import numpy as np
 import soundfile as sf
 from PIL import Image, ImageDraw, ImageFont
 
-LYRICS_JSON = str(PROJECT_ROOT / os.path.join('work', 'audio', 'lyrics_aligned_v2.json'))
+LYRICS_JSON = next((str(PROJECT_ROOT / 'work' / 'audio' / fn) for fn in ('lyrics_aligned_v3_mms.json', 'lyrics_aligned_v2.json', 'lyrics_input.json') if (PROJECT_ROOT / 'work' / 'audio' / fn).exists()), str(PROJECT_ROOT / 'docs' / 'data' / 'lyrics_input.example.json'))
 SONG_WAV = str(PROJECT_ROOT / os.path.join('audio', 'song.wav'))
 FPS = 24
 

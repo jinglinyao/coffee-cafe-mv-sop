@@ -1,4 +1,4 @@
-"""Production Meta MMS_FA Phoneme/Word CTC Forced Alignment for 《咖啡馆的二分之一》.
+r"""Production Meta MMS_FA Phoneme/Word CTC Forced Alignment for 《咖啡馆的二分之一》.
 Reads:
   - <PROJECT_ROOT>\audio\sep\htdemucs\song\vocals.wav
   - <PROJECT_ROOT>\work\audio\lyrics_aligned.json
@@ -17,8 +17,9 @@ import torch, torchaudio
 os.environ["TORCH_HOME"] = os.environ.get("TORCH_HOME", str(PROJECT_ROOT / "models" / "torch"))
 
 VOC_P  = str(PROJECT_ROOT / os.path.join('audio', 'sep', 'htdemucs', 'song', 'vocals.wav'))
-LYR1_P = str(PROJECT_ROOT / os.path.join('work', 'audio', 'lyrics_aligned.json'))
-LYR2_P = str(PROJECT_ROOT / os.path.join('work', 'audio', 'lyrics_aligned_v2.json'))
+LYR_IN_P = str(PROJECT_ROOT / 'work' / 'audio' / 'lyrics_input.json')
+LYR1_P = LYR_IN_P if os.path.exists(LYR_IN_P) else str(PROJECT_ROOT / 'work' / 'audio' / 'lyrics_aligned.json')
+LYR2_P = LYR_IN_P if os.path.exists(LYR_IN_P) else str(PROJECT_ROOT / 'work' / 'audio' / 'lyrics_aligned_v2.json')
 OUT_P  = str(PROJECT_ROOT / os.path.join('work', 'audio', 'lyrics_aligned_v3_mms.json'))
 
 ALLOWED = set("abcdefghijklmnopqrstuvwxyz'")
