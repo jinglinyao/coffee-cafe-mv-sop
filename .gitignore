@@ -1,0 +1,47 @@
+# Local user media, copyrighted audio, lyrics & rendered outputs (NEVER commit)
+audio/
+deliver/
+publish/
+work/
+assets/
+fonts/
+*.mp3
+*.wav
+*.flac
+*.ogg
+*.mp4
+*.mkv
+*.mov
+*.ass
+*.srt
+*.lrc
+*.vrm
+*.vroid
+*.fbx
+*.obj
+
+# Unity generated & local cache
+unity/Library/
+unity/Temp/
+unity/Obj/
+unity/Build/
+unity/Builds/
+unity/Logs/
+unity/UserSettings/
+unity/.vs/
+unity/*.csproj
+unity/*.sln
+unity/Assets/CoffeeMV/PolyHaven/
+unity/Assets/CoffeeMV/Textures/Paper/
+unity/Assets/CoffeeMV/Textures/V5/
+unity/Assets/CoffeeMV/Scenes/
+
+# Python cache & env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.log
+.DS_Store
+Thumbs.db

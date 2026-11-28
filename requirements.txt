@@ -1,0 +1,16 @@
+# Core scientific / image / video pipeline
+numpy>=1.26.0
+Pillow>=10.3.0
+opencv-python>=4.9.0
+soundfile>=0.12.1
+librosa>=0.10.1
+scipy>=1.12.0
+requests>=2.31.0
+
+# GPU filmic grading & Meta MMS_FA forced alignment
+# Install CUDA-matched PyTorch & torchaudio from https://pytorch.org/get-started/locally/
+torch>=2.3.0
+torchaudio>=2.3.0
+
+# Vocal stem separation (optional, Step 1)
+demucs>=4.0.1

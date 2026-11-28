@@ -1,0 +1,290 @@
+{
+  "version": "v2.1",
+  "floorY": -6.8168,
+  "linHeight": 1.7168,
+  "linArmLen": 0.452,
+  "grounded_chairs_orig": 19,
+  "stacked_chairs_count": 4,
+  "bar_front": {
+    "minX": 6.68,
+    "maxX": 7.1,
+    "minZ": -2.05,
+    "maxZ": -0.35,
+    "topH": 0.88,
+    "kneeRecessMinX": 6.8
+  },
+  "bar_back": {
+    "minX": 8.02,
+    "maxX": 8.58,
+    "minZ": -2.05,
+    "maxZ": -0.35,
+    "topH": 0.9
+  },
+  "se_table_compact": {
+    "minX": 4.16,
+    "maxX": 4.78,
+    "minZ": -4.52,
+    "maxZ": -3.86,
+    "topH": 0.793
+  },
+  "se_booth_north_pocket_m": {
+    "widthX": 1.058,
+    "depthZ": 0.513
+  },
+  "se_lamp_raised_m": {
+    "x": 4.7,
+    "z": -3.9,
+    "oldMinYRel": 1.696,
+    "newMinYRel": 2.15
+  },
+  "unstacked_chairs": [
+    {
+      "name": "Unstacked_1_N483",
+      "box": [
+        4.62,
+        5.04,
+        0.66,
+        1.22
+      ],
+      "yaw": 180,
+      "unity_rotY": 0
+    },
+    {
+      "name": "Unstacked_2_E238",
+      "box": [
+        3.02,
+        3.58,
+        -0.49,
+        -0.07
+      ],
+      "yaw": -90,
+      "unity_rotY": 90
+    },
+    {
+      "name": "Unstacked_3_W238",
+      "box": [
+        1.18,
+        1.74,
+        -0.49,
+        -0.07
+      ],
+      "yaw": 90,
+      "unity_rotY": 270
+    },
+    {
+      "name": "Unstacked_4_E318",
+      "box": [
+        3.82,
+        4.38,
+        1.28,
+        1.7
+      ],
+      "yaw": -90,
+      "unity_rotY": 90
+    }
+  ],
+  "indoor_decor": [
+    {
+      "name": "VintageCabinet_Interior",
+      "model": "vintage_cabinet_01",
+      "x": 5.48,
+      "z": 2.31,
+      "rotY": -90,
+      "height": 1.61
+    },
+    {
+      "name": "StandingChalkboard_SE",
+      "model": "standing_chalkboard_01",
+      "x": 6.38,
+      "z": -4.1,
+      "rotY": -20,
+      "height": 1.15
+    }
+  ],
+  "behind_bar_alley_width": 0.92,
+  "bar_south_exit_doorway_m": 0.889,
+  "stools": [
+    {
+      "name": "Stool_1",
+      "x": 6.32,
+      "z": -1.65,
+      "r": 0.19,
+      "seatY": 0.68
+    },
+    {
+      "name": "Stool_2",
+      "x": 6.32,
+      "z": -0.95,
+      "r": 0.19,
+      "seatY": 0.68
+    }
+  ],
+  "bar_conflicts": [],
+  "min_stool_gap_m": 0.17,
+  "min_stool_obs": "Stage2_BarFront",
+  "lin_marks": [
+    {
+      "id": "MarkA_MidAisle",
+      "x": 3.4,
+      "z": -2.8,
+      "yaw": -90,
+      "desc": "A: 中东过道\n(3.40,-2.80)"
+    },
+    {
+      "id": "MarkB_BarServe",
+      "x": 7.38,
+      "z": -1.0,
+      "yaw": -90,
+      "desc": "B: 吧台冲/递\n(7.38,-1.00)"
+    },
+    {
+      "id": "MarkC_EastStage",
+      "x": 5.9,
+      "z": -2.65,
+      "yaw": -55,
+      "desc": "C: 东区主唱枢纽\n(5.90,-2.65)"
+    },
+    {
+      "id": "MarkD_BoothSit",
+      "x": 5.16,
+      "z": -3.94,
+      "yaw": -90,
+      "desc": "D: 东南卡座\n(5.16,-3.94)"
+    }
+  ],
+  "walk_path": [
+    [
+      7.38,
+      -1.0
+    ],
+    [
+      7.48,
+      -2.18
+    ],
+    [
+      7.15,
+      -2.48
+    ],
+    [
+      5.9,
+      -2.65
+    ],
+    [
+      3.4,
+      -2.8
+    ]
+  ],
+  "booth_approach": [
+    [
+      5.9,
+      -2.65
+    ],
+    [
+      4.62,
+      -3.12
+    ],
+    [
+      4.62,
+      -3.52
+    ]
+  ],
+  "booth_slide_final": [
+    [
+      4.62,
+      -3.52
+    ],
+    [
+      5.16,
+      -3.6
+    ],
+    [
+      5.16,
+      -3.94
+    ]
+  ],
+  "segment_lengths_m": {
+    "MarkB_BarServe__MarkC_EastStage": 2.892,
+    "MarkC_EastStage__MarkA_MidAisle": 2.504,
+    "MarkC_EastStage__MarkD_BoothSit": 1.764,
+    "MarkB_BarServe__MarkD_BoothSit": 4.655,
+    "MarkB_BarServe__MarkA_MidAisle": 5.396,
+    "MarkD_BoothSit__MarkA_MidAisle": 4.268
+  },
+  "walk_path_len_m": 5.396,
+  "walk_path_min_gap_m": 0.04,
+  "walk_path_min_obs": "Stage2_BarFront@(7.38,-1.00)",
+  "booth_approach_min_gap_m": 0.094,
+  "booth_approach_min_obs": "SM_Booth_LOD0@(4.86,-3.03)",
+  "lamp_min_dist_m": 1.295,
+  "p6_sight_blocker": null,
+  "customer_table_edge_gaps": {
+    "P1": 0.238,
+    "P2": 0.252,
+    "P3": 0.36,
+    "P4": 0.086,
+    "P5": 0.097,
+    "P6": 0.102
+  },
+  "paper_customers": [
+    {
+      "id": "P1",
+      "name": "贝雷帽画师(北卡座右)",
+      "x": -1.44,
+      "z": 3.73,
+      "yaw": -90,
+      "unity_36people_rotY": 90,
+      "seatY": 0.533,
+      "pose": "seated_booth"
+    },
+    {
+      "id": "P2",
+      "name": "礼帽读报人(北卡座左)",
+      "x": -2.69,
+      "z": 3.73,
+      "yaw": 90,
+      "unity_36people_rotY": 270,
+      "seatY": 0.533,
+      "pose": "seated_booth"
+    },
+    {
+      "id": "P3",
+      "name": "钟形帽女士(吧台Stool2)",
+      "x": 6.32,
+      "z": -0.95,
+      "yaw": 90,
+      "unity_36people_rotY": 270,
+      "seatY": 0.68,
+      "pose": "bar_stool"
+    },
+    {
+      "id": "P4",
+      "name": "围巾学生(C03外移坐)",
+      "x": -1.14,
+      "z": -1.57,
+      "yaw": 90,
+      "unity_36people_rotY": 270,
+      "seatY": 0.49,
+      "pose": "seated_chair"
+    },
+    {
+      "id": "P5",
+      "name": "眼镜上班族(C00外移坐)",
+      "x": -2.66,
+      "z": 0.08,
+      "yaw": 0,
+      "unity_36people_rotY": 180,
+      "seatY": 0.49,
+      "pose": "seated_chair"
+    },
+    {
+      "id": "P6",
+      "name": "西装旅人(东桌拉椅实座)",
+      "x": 4.07,
+      "z": -1.07,
+      "yaw": 90,
+      "unity_36people_rotY": 270,
+      "seatY": 0.49,
+      "pose": "seated_chair"
+    }
+  ]
+}

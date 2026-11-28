@@ -1,0 +1,331 @@
+{
+  "models": [
+    {
+      "id": "vintage_cabinet_01",
+      "fbx_bytes": 1787660,
+      "textures": [
+        "vintage_cabinet_01_a_ao_2k.jpg",
+        "vintage_cabinet_01_a_arm_2k.jpg",
+        "vintage_cabinet_01_a_diff_2k.jpg",
+        "vintage_cabinet_01_a_metgloss_2k.png",
+        "vintage_cabinet_01_a_nor_gl_2k.jpg",
+        "vintage_cabinet_01_a_rough_2k.jpg",
+        "vintage_cabinet_01_b_diff_2k.jpg",
+        "vintage_cabinet_01_b_metgloss_2k.png",
+        "vintage_cabinet_01_b_nor_gl_2k.jpg",
+        "vintage_cabinet_01_b_rough_2k.jpg"
+      ],
+      "prefixes": [
+        "vintage_cabinet_01_a",
+        "vintage_cabinet_01_b"
+      ],
+      "converted": [
+        "vintage_cabinet_01_a_ao_2k.jpg",
+        "vintage_cabinet_01_a_metgloss_2k.png",
+        "vintage_cabinet_01_b_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "bar_chair_round_01",
+      "fbx_bytes": 665308,
+      "textures": [
+        "bar_chair_round_01_ao_2k.jpg",
+        "bar_chair_round_01_arm_2k.jpg",
+        "bar_chair_round_01_diff_2k.jpg",
+        "bar_chair_round_01_metgloss_2k.png",
+        "bar_chair_round_01_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "bar_chair_round_01"
+      ],
+      "converted": [
+        "bar_chair_round_01_ao_2k.jpg",
+        "bar_chair_round_01_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "standing_chalkboard_01",
+      "fbx_bytes": 82220,
+      "textures": [
+        "standing_chalkboard_01_board_ao_2k.jpg",
+        "standing_chalkboard_01_board_arm_2k.jpg",
+        "standing_chalkboard_01_board_diff_2k.jpg",
+        "standing_chalkboard_01_board_metgloss_2k.png",
+        "standing_chalkboard_01_board_nor_gl_2k.jpg",
+        "standing_chalkboard_01_frame_ao_2k.jpg",
+        "standing_chalkboard_01_frame_arm_2k.jpg",
+        "standing_chalkboard_01_frame_diff_2k.jpg",
+        "standing_chalkboard_01_frame_metgloss_2k.png",
+        "standing_chalkboard_01_frame_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "standing_chalkboard_01_board",
+        "standing_chalkboard_01_frame"
+      ],
+      "converted": [
+        "standing_chalkboard_01_board_ao_2k.jpg",
+        "standing_chalkboard_01_board_metgloss_2k.png",
+        "standing_chalkboard_01_frame_ao_2k.jpg",
+        "standing_chalkboard_01_frame_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "CashRegister_01",
+      "fbx_bytes": 393100,
+      "textures": [
+        "CashRegister_01_ao_2k.jpg",
+        "CashRegister_01_arm_2k.jpg",
+        "CashRegister_01_diff_2k.jpg",
+        "CashRegister_01_glass_ao_2k.jpg",
+        "CashRegister_01_glass_arm_2k.jpg",
+        "CashRegister_01_glass_diff_2k.jpg",
+        "CashRegister_01_glass_metgloss_2k.png",
+        "CashRegister_01_glass_nor_gl_2k.jpg",
+        "CashRegister_01_metgloss_2k.png",
+        "CashRegister_01_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "CashRegister_01",
+        "CashRegister_01_glass"
+      ],
+      "converted": [
+        "CashRegister_01_ao_2k.jpg",
+        "CashRegister_01_glass_ao_2k.jpg",
+        "CashRegister_01_glass_metgloss_2k.png",
+        "CashRegister_01_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "vintage_electric_kettle",
+      "fbx_bytes": 420620,
+      "textures": [
+        "vintage_electric_kettle_ao_2k.jpg",
+        "vintage_electric_kettle_arm_2k.jpg",
+        "vintage_electric_kettle_diff_2k.jpg",
+        "vintage_electric_kettle_metgloss_2k.png",
+        "vintage_electric_kettle_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "vintage_electric_kettle"
+      ],
+      "converted": [
+        "vintage_electric_kettle_ao_2k.jpg",
+        "vintage_electric_kettle_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "metal_jug",
+      "fbx_bytes": 169404,
+      "textures": [
+        "metal_jug_ao_2k.jpg",
+        "metal_jug_arm_2k.jpg",
+        "metal_jug_diff_2k.jpg",
+        "metal_jug_metgloss_2k.png",
+        "metal_jug_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "metal_jug"
+      ],
+      "converted": [
+        "metal_jug_ao_2k.jpg",
+        "metal_jug_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "tea_set_01",
+      "fbx_bytes": 1142860,
+      "textures": [
+        "tea_set_01_ao_2k.jpg",
+        "tea_set_01_arm_2k.jpg",
+        "tea_set_01_diff_2k.jpg",
+        "tea_set_01_metgloss_2k.png",
+        "tea_set_01_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "tea_set_01"
+      ],
+      "converted": [
+        "tea_set_01_ao_2k.jpg",
+        "tea_set_01_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "wooden_spoon",
+      "fbx_bytes": 220572,
+      "textures": [
+        "wooden_spoon_ao_2k.jpg",
+        "wooden_spoon_arm_2k.jpg",
+        "wooden_spoon_diff_2k.jpg",
+        "wooden_spoon_metgloss_2k.png",
+        "wooden_spoon_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "wooden_spoon"
+      ],
+      "converted": [
+        "wooden_spoon_ao_2k.jpg",
+        "wooden_spoon_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "croissant",
+      "fbx_bytes": 93148,
+      "textures": [
+        "croissant_ao_2k.jpg",
+        "croissant_arm_2k.jpg",
+        "croissant_diff_2k.jpg",
+        "croissant_metgloss_2k.png",
+        "croissant_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "croissant"
+      ],
+      "converted": [
+        "croissant_ao_2k.jpg",
+        "croissant_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "carrot_cake",
+      "fbx_bytes": 556012,
+      "textures": [
+        "carrot_cake_ao_2k.jpg",
+        "carrot_cake_arm_2k.jpg",
+        "carrot_cake_diff_2k.jpg",
+        "carrot_cake_metgloss_2k.png",
+        "carrot_cake_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "carrot_cake"
+      ],
+      "converted": [
+        "carrot_cake_ao_2k.jpg",
+        "carrot_cake_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "strawberry_chocolate_cake",
+      "fbx_bytes": 933020,
+      "textures": [
+        "strawberry_chocolate_cake_ao_2k.jpg",
+        "strawberry_chocolate_cake_arm_2k.jpg",
+        "strawberry_chocolate_cake_diff_2k.jpg",
+        "strawberry_chocolate_cake_metgloss_2k.png",
+        "strawberry_chocolate_cake_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "strawberry_chocolate_cake"
+      ],
+      "converted": [
+        "strawberry_chocolate_cake_ao_2k.jpg",
+        "strawberry_chocolate_cake_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "carved_wooden_plate",
+      "fbx_bytes": 87340,
+      "textures": [
+        "carved_wooden_plate_ao_2k.jpg",
+        "carved_wooden_plate_arm_2k.jpg",
+        "carved_wooden_plate_diff_2k.jpg",
+        "carved_wooden_plate_metgloss_2k.png",
+        "carved_wooden_plate_nor_gl_2k.jpg"
+      ],
+      "prefixes": [
+        "carved_wooden_plate"
+      ],
+      "converted": [
+        "carved_wooden_plate_ao_2k.jpg",
+        "carved_wooden_plate_metgloss_2k.png"
+      ]
+    }
+  ],
+  "arch_textures": [
+    {
+      "id": "rosewood_veneer1",
+      "files": [
+        "rosewood_veneer1_ao_2k.jpg",
+        "rosewood_veneer1_arm_2k.jpg",
+        "rosewood_veneer1_diff_2k.jpg",
+        "rosewood_veneer1_metgloss_2k.png",
+        "rosewood_veneer1_nor_gl_2k.jpg"
+      ],
+      "converted": [
+        "rosewood_veneer1_ao_2k.jpg",
+        "rosewood_veneer1_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "wood_table_001",
+      "files": [
+        "wood_table_001_ao_2k.jpg",
+        "wood_table_001_arm_2k.jpg",
+        "wood_table_001_diff_2k.jpg",
+        "wood_table_001_metgloss_2k.png",
+        "wood_table_001_nor_gl_2k.jpg"
+      ],
+      "converted": [
+        "wood_table_001_ao_2k.jpg",
+        "wood_table_001_metgloss_2k.png"
+      ]
+    },
+    {
+      "id": "marble_01",
+      "files": [
+        "marble_01_ao_2k.jpg",
+        "marble_01_arm_2k.jpg",
+        "marble_01_diff_2k.jpg",
+        "marble_01_metgloss_2k.png",
+        "marble_01_nor_gl_2k.jpg"
+      ],
+      "converted": [
+        "marble_01_ao_2k.jpg",
+        "marble_01_metgloss_2k.png"
+      ]
+    }
+  ],
+  "paper_textures": {
+    "paper001": [
+      {
+        "file": "Paper001_2K-JPG_Color.jpg",
+        "bytes": 1413518
+      },
+      {
+        "file": "Paper001_2K-JPG_NormalGL.jpg",
+        "bytes": 4905427
+      },
+      {
+        "file": "Paper001_2K-JPG_Roughness.jpg",
+        "bytes": 1726250
+      }
+    ],
+    "paper006": [
+      {
+        "file": "Paper006_2K-JPG_Color.jpg",
+        "bytes": 5314220
+      },
+      {
+        "file": "Paper006_2K-JPG_NormalGL.jpg",
+        "bytes": 2895842
+      },
+      {
+        "file": "Paper006_2K-JPG_Roughness.jpg",
+        "bytes": 2632298
+      }
+    ],
+    "cardboard004": [
+      {
+        "file": "Cardboard004_2K-JPG_Color.jpg",
+        "bytes": 5176501
+      },
+      {
+        "file": "Cardboard004_2K-JPG_NormalGL.jpg",
+        "bytes": 5995598
+      },
+      {
+        "file": "Cardboard004_2K-JPG_Roughness.jpg",
+        "bytes": 2598344
+      }
+    ]
+  }
+}
