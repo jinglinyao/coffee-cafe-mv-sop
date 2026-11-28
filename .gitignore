@@ -1,10 +1,10 @@
 # Local user media, copyrighted audio, lyrics & rendered outputs (NEVER commit)
-audio/
-deliver/
-publish/
-work/
-assets/
-fonts/
+/audio/
+/deliver/
+/publish/
+/work/
+/assets/
+/fonts/
 *.mp3
 *.wav
 *.flac
